@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuantumSoft – Услуги</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">
+                <div class="logo__icon"></div>
+                <span class="logo__text">QuantumSoft</span>
+            </div>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav__link">Главная</a>
+                <a href="about.html" class="nav__link">О компании</a>
+                <a href="services.html" class="nav__link active">Услуги</a>
+                <a href="contact.html" class="nav__link">Контакты</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-hero__title">Наши услуги</h1>
+            </div>
+        </section>
+
+        <section class="services">
+            <div class="container">
+                <div class="services__grid">
+                    <article class="service">
+                        <div class="service_icon service_icon--web"></div>
+                        <h3 class="service__title">Веб-разработка</h3>
+                        <p class="service__desc">Создание современных, быстрых и адаптивных сайтов</p>
+                        <button class="btn service__btn" data-price="от 150 000 ₽">Подробнее</button>
+                    </article>
+                    <article class="service">
+                        <div class="service_icon service_icon--mobile"></div>
+                        <h3 class="service__title">Мобильные приложения</h3>
+                        <p class="service__desc">Нативные и кроссплатформенные решения для iOS и Android</p>
+                        <button class="btn service__btn" data-price="от 300 000 ₽">Подробнее</button>
+                    </article>
+                    <article class="service">
+                        <div class="service_icon service_icon--cloud"></div>
+                        <h3 class="service__title">Облачные решения</h3>
+                        <p class="service__desc">Миграция, масштабирование и управление инфраструктурой</p>
+                        <button class="btn service__btn" data-price="от 200 000 ₽">Подробнее</button>
+                    </article>
+                </div>
+
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col">
+                <div class="logo logo--footer">
+                    <div class="logo__icon"></div>
+                    <span class="logo__text">QuantumSoft</span>
+                </div>
+                <p class="footer__copyright">© 2025 QuantumSoft. Все права защищены.</p>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__title">Навигация</h4>
+                <ul class="footer__list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__title">Контакты</h4>
+                <p class="footer__contact">Email: info@QuantumSoft.ru</p>
+                <p class="footer__contact">Тел: +7 (495) 123-45-67</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
